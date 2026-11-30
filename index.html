@@ -212,6 +212,7 @@
   .ps-av{width:44px; height:44px; border-radius:50%; display:grid; place-items:center; color:#fff; font-weight:800; font-size:15px; flex-shrink:0; letter-spacing:.02em; box-shadow:0 2px 5px rgba(0,0,0,.18);}
   a.tl-btn{text-decoration:none;} .ps-ct{padding:7px 6px; font-size:12.5px;} .ps-wa{background:#E3F6E8; border-color:#9BD3AA; color:#1E6B34;} .ps-wa:hover{background:#CDEFD6;}
   .ps-card .tl-acts{flex-wrap:wrap;}
+  .tl-card .tl-acts{flex-wrap:wrap;} .tl-card .tl-acts .tl-btn{flex:1 1 calc(50% - 6px);}
   .ct-data{width:44px; flex-shrink:0; text-align:center; background:#F1F0E4; border:1px solid #DEDEC8; border-radius:10px; padding:4px 0; line-height:1.05;} .ct-data b{display:block; font-size:17px; color:var(--ink);} .ct-data small{font-size:10.5px; text-transform:uppercase; color:var(--ink-soft); font-weight:700;}
   .ct-data.ct-atr{background:#FBE3DE; border-color:#E8B4A9;} .ct-data.ct-atr b{color:var(--cost-dark);}
   .ct-cab-atr b{color:#FFD0C4;}
@@ -7218,6 +7219,8 @@
     }
     h += '<div class="tl-foot"><button type="button" class="tl-link" data-action="inativar-talhao" data-id="' + t.id + '" title="Tira o talhão das listas e do mapa sem apagar o histórico">⏸️ Inativar talhão</button></div>';
     h += '<div class="tl-acts"><button type="button" class="tl-btn tl-pri" data-action="abrir-mapa-talhao" data-id="' + t.id + '">🗺️ Mapa</button><button type="button" class="tl-btn" data-action="edit-talhao" data-id="' + t.id + '">✏️ Editar</button>';
+    var sfRas = safra || state.safras.filter(function(x){ return x.talhaoId === t.id; }).sort(function(a, b){ return String(b.dataPlantio || b.anoAgricola || '').localeCompare(String(a.dataPlantio || a.anoAgricola || '')); })[0];
+    if(sfRas) h += '<button type="button" class="tl-btn" data-action="abrir-rastreabilidade" data-id="' + sfRas.id + '" title="Aplicações, carência, colheita e destino deste talhão (' + escapeHtml(culturaNome(sfRas.culturaId) + ' ' + (sfRas.anoAgricola || '')) + ')">🔗 Rastreabilidade</button>';
     if(an){
       var recsT = recomendacoesDoTalhao(t.id), pendT = recsT.filter(function(x){ return x.rec.status !== 'Aplicada'; }).length;
       h += '<button type="button" class="tl-btn" data-action="recom-nova-talhao" data-id="' + t.id + '" title="Calagem, fosfatagem, potassagem, gesso…">📋 Recomend.' + (pendT ? ' <span class="tl-badge">' + pendT + '</span>' : '') + '</button>';
@@ -17663,7 +17666,9 @@
     if(action === 'fin-ver-quitados'){ financiamentosVerQuitados = btn.dataset.ver === '1'; renderFinanciamentos(); return; }
     if(action === 'toggle-safras-inativas'){ safrasOcultarInativas = !safrasOcultarInativas; try{ localStorage.setItem('agro-ocultar-safras-inativas', safrasOcultarInativas ? '1' : '0'); }catch(e){} renderSafras(); return; }
     if(action === 'abrir-rastreabilidade'){
-      rastreabilidadeSafraId = id; renderSafras();
+      rastreabilidadeSafraId = id;
+      var abaSf = document.getElementById('tab-safras'); if(abaSf && abaSf.classList.contains('hidden')) switchTab('safras');
+      renderSafras();
       var secR = document.getElementById('secao-rastreabilidade'); if(secR) secR.scrollIntoView({behavior:'smooth', block:'start'});
       return;
     }
