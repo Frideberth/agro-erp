@@ -593,6 +593,31 @@
   .di-st-aex{background:#FFF1D6; color:#8A6514;} .di-st-exec{background:#DDEEF6; color:#2F6F8F;} .di-st-atr{background:#FBE3DE; color:#A23E2E;}
   .di-prod-falta{border-color:#E8A797 !important; background:#FDF0EC !important; color:#A23E2E;}
   .di-prog-acts{flex-wrap:wrap; justify-content:flex-end;}
+  .fcc{margin:10px 0 12px; padding:12px 14px; border:1px solid var(--paper-line); border-radius:12px; background:#FAF9F1;} .fcc-tit{font-weight:700; font-size:13.5px; margin-bottom:8px;} .fcc-tit small{font-weight:400; color:var(--ink-soft); font-size:12px; margin-left:6px;}
+  .fcc-t{width:100%; font-size:12.5px; margin-bottom:8px;} .fcc-t td{padding:6px 8px; border-top:1px solid #ECEADB; vertical-align:middle;} .fcc-ac{white-space:nowrap; text-align:right;} .fcc-ac .btn-edit{font-size:11.5px; margin-left:4px;}
+  .fcc-tag{font-size:11px; font-weight:700; padding:2px 8px; border-radius:99px;} .fcc-tag.desp{background:#FBE3DE; color:#9A3B2A;} .fcc-tag.cota{background:#DDEEF6; color:#2F6F8F;}
+  .fcc-cand{background:#FFF8E6; border:1px solid #E9C98A; border-radius:10px; padding:8px 10px; font-size:12.5px; margin-bottom:8px;} .fcc-cl{display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; align-items:center; padding:5px 0; border-top:1px dashed #E9C98A;} .fcc-cl:first-of-type{border-top:0;} .fcc-cl .btn-edit{font-size:11.5px; margin-left:4px;} .fcc-sug{border-color:#2F6F8F !important; color:#2F6F8F !important; font-weight:700;}
+  .fcc-add{display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin:4px 0 8px;} .fcc-add select, .fcc-add input{font:inherit; font-size:12.5px; padding:6px 8px; border:1px solid var(--paper-line); border-radius:8px; background:#fff;} .fcc-add input[type=number]{width:120px;}
+  .fcc-res{font-size:13px; padding:8px 10px; background:#fff; border-radius:8px; border:1px solid var(--paper-line);} .fcc-liq{color:#3F6B1E; font-size:14px;} .fcc-nota{font-size:11.5px; color:var(--ink-soft); margin:6px 0 0;}
+  /* ---------- Seletor tipo C (grupos à esquerda, tabela à direita) ---------- */
+  .selc-campo{display:flex; align-items:center; gap:9px; flex:1; min-width:240px; max-width:560px; padding:6px 10px; border:1px solid var(--paper-line); border-radius:10px; background:#fff; cursor:pointer; font:inherit; text-align:left; color:var(--ink);}
+  .selc-campo:hover{border-color:#4E7A2E;} .selc-campo .selc-ic{width:30px; height:30px; border-radius:8px; background:var(--paper-2); display:flex; align-items:center; justify-content:center; font-size:16px; flex-shrink:0;}
+  .selc-campo .selc-tx{flex:1; min-width:0;} .selc-campo b{display:block; font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;} .selc-campo small{display:block; font-size:11.5px; color:var(--ink-soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;} .selc-campo.vazio b{color:var(--ink-soft); font-weight:500;} .selc-ar{color:var(--ink-soft);}
+  .selc-ov{position:fixed; inset:0; background:rgba(20,25,10,.55); z-index:10000; display:none; align-items:center; justify-content:center; padding:20px;} .selc-ov.on{display:flex;}
+  .selc-jan{background:var(--paper); width:100%; max-width:980px; height:min(640px, 88vh); border-radius:16px; display:flex; flex-direction:column; overflow:hidden; box-shadow:0 20px 50px rgba(0,0,0,.35); color:var(--ink);}
+  .selc-cab{display:flex; justify-content:space-between; align-items:center; padding:12px 16px; border-bottom:1px solid var(--paper-line);} .selc-cab b{font-size:16px;} .selc-x{background:none; border:0; font-size:22px; cursor:pointer; color:var(--ink-soft);}
+  .selc-corpo{flex:1; display:grid; grid-template-columns:240px 1fr; min-height:0;}
+  .selc-esq{background:var(--paper-2); border-right:1px solid var(--paper-line); overflow:auto; display:flex; flex-direction:column;}
+  .selc-modos{display:flex; border-bottom:1px solid var(--paper-line); position:sticky; top:0; z-index:1;} .selc-modos button{flex:1; font:inherit; font-size:12.5px; font-weight:700; padding:10px 6px; border:0; background:var(--paper-2); color:var(--ink-soft); cursor:pointer;} .selc-modos button.on{background:#fff; color:var(--ink);}
+  .selc-grupos button{display:flex; justify-content:space-between; gap:8px; width:100%; padding:10px 12px; border:0; border-left:3px solid transparent; background:none; font:inherit; font-size:13px; text-align:left; cursor:pointer; color:var(--ink);} .selc-grupos button.on{background:#fff; border-left-color:#4E7A2E; font-weight:700;}
+  .selc-grupos small{display:block; font-size:11px; color:var(--ink-soft); font-weight:400;} .selc-grupos em{font-style:normal; font-size:11.5px; color:var(--ink-soft);}
+  .selc-dir{display:flex; flex-direction:column; min-width:0; min-height:0; background:#fff;} .selc-top{padding:10px; border-bottom:1px solid var(--paper-line);}
+  .selc-top input{width:100%; font:inherit; font-size:14.5px; padding:9px 12px; border:1px solid var(--paper-line); border-radius:10px;}
+  .selc-tab{flex:1; overflow:auto;} .selc-t{width:100%; border-collapse:collapse; font-size:13px;} .selc-t th{position:sticky; top:0; background:#FAF9F1; text-align:left; font-size:11px; text-transform:uppercase; letter-spacing:.03em; color:var(--ink-soft); padding:8px 10px; border-bottom:1px solid var(--paper-line); cursor:pointer; white-space:nowrap;}
+  .selc-t td{padding:8px 10px; border-bottom:1px solid #EFEDE0; vertical-align:top;} .selc-t td small{display:block; font-size:11.5px; color:var(--ink-soft);} .selc-t .num{text-align:right; white-space:nowrap;} .selc-t tbody tr{cursor:pointer;} .selc-t tbody tr:hover td{background:var(--paper-2);} .selc-t tr.atual td{background:#DCEBCB;}
+  .selc-t mark{background:#FBE7A6; border-radius:3px; padding:0 1px;} .selc-us{color:#4E7A2E !important; font-weight:600;} .selc-neg{color:#B4442F; font-weight:700;} .selc-vazio{padding:30px; text-align:center; color:var(--ink-soft); font-size:13px;}
+  @media (max-width:700px){ .selc-ov{padding:0; align-items:flex-end;} .selc-jan{height:92vh; border-radius:18px 18px 0 0;} .selc-corpo{grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(0,1fr);} .selc-esq{border-right:0; border-bottom:1px solid var(--paper-line); max-height:none; overflow:visible; min-width:0;} .selc-modos{position:static;} .selc-t td, .selc-t th{padding:7px 6px;} .selc-grupos{display:flex; overflow-x:auto;} .selc-grupos button{white-space:nowrap; width:auto; border-left:0; border-bottom:3px solid transparent;} .selc-grupos button.on{border-bottom-color:#4E7A2E;} .selc-grupos small{display:none;} .selc-t th:nth-child(2), .selc-t td:nth-child(2){display:none;} }
+  body.selc-aberto{overflow:hidden;}
   /* ---------- Livro Caixa (LCDPR) ---------- */
   .lc-box{padding:14px 16px; margin-bottom:12px;} .lc-tit{font-weight:700; font-size:14.5px; margin-bottom:10px; display:flex; gap:10px; align-items:baseline; flex-wrap:wrap;} .lc-tit small{font-weight:400; color:var(--ink-soft); font-size:12px;}
   .lc-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:10px 12px; align-items:start;}
@@ -2528,6 +2553,13 @@
           if(mudouCp) saveKey('contasPagar', state.contasPagar);
           if(mudouCr) saveKey('contasReceber', state.contasReceber);
           marcarImportAplicado('cp-cr-plano-contas-v1');
+        })();
+        (function(){
+          // Secador (Sicoob, contrato 262228462711): liga os custos da contratação já lançados ao contrato; integralização = cota-capital (pedido do dono em 02/12/2026)
+          if(importJaAplicado('custos-contratacao-secador-v1')) return;
+          var finS = state.financiamentos.find(function(x){ return String(x.numeroContrato || '').replace(/\D/g, '') === '262228462711'; });
+          if(finS){ var mudS = false; finCandidatosCusto(finS).forEach(function(x){ if(!/tarifa/.test(semAcento(contaNome(x.contaId)))) return; finMarcarCusto(x, finS, ehCotaCapitalTexto(x.descricao)); mudS = true; }); if(mudS) saveKey('financeiro', state.financeiro); }
+          marcarImportAplicado('custos-contratacao-secador-v1');
         })();
         (function(){
           // Financiamentos 2026: separa juros × amortização nas parcelas já pagas e lança a liberação dos custeios (pedido do dono em 27/11/2026)
@@ -4653,6 +4685,8 @@
       // fora do livro por padrão
       var motivo = '';
       if(f.movFinanciamento && f.finMov === 'liberacao') motivo = 'liberação de financiamento — empréstimo não é receita';
+      else if(f.movFinanciamento && f.finMov === 'cota') motivo = 'cota-capital na cooperativa — fica guardada em seu nome, não é despesa';
+      else if(f.movFinanciamento && f.finMov === 'amortizacao' && fin && fin.liberacaoFinanceiroId && fin.tipo !== 'Custeio' && fin.tipo !== 'Outro') motivo = 'amortização — o dinheiro do financiamento passou pela sua conta; o investimento entra quando você paga o fornecedor';
       else if(f.movFinanciamento && f.finMov === 'amortizacao' && (!fin || fin.tipo === 'Custeio' || fin.tipo === 'Outro')) motivo = 'amortização de ' + (fin ? (fin.tipo === 'Outro' ? 'empréstimo' : 'custeio') : 'financiamento') + ' — devolução do dinheiro emprestado';
       else if(contaId && fora[contaId] && (b.ent || contaTipo(contaId) !== 'receita')) motivo = 'conta "' + cn + '" está marcada para ficar fora';
       var incluir = f.lcdprIncluir === true ? true : (f.lcdprIncluir === false ? false : !motivo);
@@ -4814,7 +4848,7 @@
   }
   function lcRegrasHtml(){
     var fora = lcContasFora(), h = '<div class="paper lc-box"><div class="lc-tit">📏 Contas do plano que ficam fora do Livro <small>o Livro Caixa só leva receitas e despesas da atividade rural — confirme com seu contador</small></div>';
-    h += '<p class="lc-nota">Já ficam fora sozinhos: <b>liberação de financiamento</b> (empréstimo não é receita) e <b>amortização de custeio/empréstimo</b> (é só devolver o dinheiro). Os <b>juros</b> entram como despesa. As parcelas de financiamento de <b>investimento e aquisição</b> entram como investimento, porque o banco pagou a máquina/obra direto ao vendedor.</p>';
+    h += '<p class="lc-nota">Já ficam fora sozinhos: <b>liberação de financiamento</b> (empréstimo não é receita) e <b>amortização de custeio/empréstimo</b> (é só devolver o dinheiro). Os <b>juros</b> entram como despesa. As parcelas de financiamento de <b>investimento e aquisição</b> entram como investimento quando o banco pagou direto ao vendedor; se a liberação foi lançada no Caixa (o dinheiro passou pela sua conta), entra o pagamento ao fornecedor e as parcelas ficam fora. A <b>cota-capital</b> de cooperativa também fica fora.</p>';
     state.subgruposFinanceiro.forEach(function(sg){
       var cts = state.contasFinanceiro.filter(function(c){ return c.subgrupoId === sg.id; }); if(!cts.length) return;
       h += '<div class="lc-sub">' + escapeHtml(sg.nome) + '</div><div class="lc-contas">' + cts.map(function(c){ return '<label class="lc-chk"><input type="checkbox" data-lc-fora="' + c.id + '"' + (fora[c.id] ? ' checked' : '') + '> ' + escapeHtml(c.nome) + '</label>'; }).join('') + '</div>';
@@ -8524,7 +8558,7 @@
       h += '<span class="fn-ic ' + (rec ? 'fn-ic-rec' : 'fn-ic-cus') + '">' + fnIcone(f) + '</span>';
       h += '<div class="fn-main"><div class="fn-desc">' + escapeHtml(f.descricao || (f.contaId ? contaNome(f.contaId) : '—')) + (f.temAnexo ? ' <button type="button" class="fn-mini" data-action="ver-anexo" data-id="' + f.id + '" title="Ver comprovante">📎</button>' : '') + '</div>';
       h += '<div class="fn-sub">' + sub.join(' · ') + '</div>';
-      h += '<div class="fn-tags">' + (ehMovFinanciamento(f) ? '<span class="fn-orig" style="border-color:#4F95B8; color:#2F6F8F;">🏦 ' + (f.finMov === 'liberacao' ? 'crédito recebido' : 'amortização') + ' · não é ' + (f.finMov === 'liberacao' ? 'receita' : 'custo') + '</span>' : '') + '<span class="fn-dest">' + destinoCelulaHtml(f) + '</span>' + (f.origem ? '<span class="fn-orig" style="border-color:' + (ORIGEM_LANCAMENTO_LABEL[f.origem] ? ORIGEM_LANCAMENTO_LABEL[f.origem].cor : '#C9C3A4') + '; color:' + (ORIGEM_LANCAMENTO_LABEL[f.origem] ? ORIGEM_LANCAMENTO_LABEL[f.origem].cor : '#6B6B60') + ';">🔗 ' + escapeHtml(ORIGEM_LANCAMENTO_LABEL[f.origem] ? ORIGEM_LANCAMENTO_LABEL[f.origem].label : f.origem) + '</span>' : '') + '</div></div>';
+      h += '<div class="fn-tags">' + (ehMovFinanciamento(f) ? '<span class="fn-orig" style="border-color:#4F95B8; color:#2F6F8F;">🏦 ' + (f.finMov === 'liberacao' ? 'crédito recebido' : (f.finMov === 'cota' ? 'cota-capital' : 'amortização')) + ' · não é ' + (f.finMov === 'liberacao' ? 'receita' : 'custo') + '</span>' : '') + '<span class="fn-dest">' + destinoCelulaHtml(f) + '</span>' + (f.origem ? '<span class="fn-orig" style="border-color:' + (ORIGEM_LANCAMENTO_LABEL[f.origem] ? ORIGEM_LANCAMENTO_LABEL[f.origem].cor : '#C9C3A4') + '; color:' + (ORIGEM_LANCAMENTO_LABEL[f.origem] ? ORIGEM_LANCAMENTO_LABEL[f.origem].cor : '#6B6B60') + ';">🔗 ' + escapeHtml(ORIGEM_LANCAMENTO_LABEL[f.origem] ? ORIGEM_LANCAMENTO_LABEL[f.origem].label : f.origem) + '</span>' : '') + '</div></div>';
       h += '<div class="fn-dir"><b class="' + (rec ? 'fn-pos' : 'fn-neg') + '">' + (rec ? '+ ' : '− ') + fmtBRL(valorTotalLancamento(f)) + '</b>';
       h += '<span class="fn-data">' + (pend ? (atrasado ? '⚠️ venceu ' : 'vence ') : '') + (dr ? fmtDate(dr) : '—') + '</span>';
       h += '<span class="pd-nv ' + (pend ? (atrasado ? 'pd-nv-baixo' : 'pd-nv-perto') : 'pd-nv-ok') + '">' + (pend ? (atrasado ? 'Atrasado' : 'Pendente') : (rec ? 'Recebido' : 'Pago')) + '</span></div>';
@@ -9175,6 +9209,7 @@
     var entrada = Number(f.valorEntrada) || 0;
     if(entrada > 0) h += '<p style="font-size:12.5px; margin:0 0 6px;"><strong>Entrada</strong> ' + fmtBRL(entrada) + (f.dataEntrada ? ' paga em ' + fmtDate(f.dataEntrada) : '') + ' + financiado ' + fmtBRL(f.valorTotal) + ' = <strong>' + fmtBRL(entrada + (Number(f.valorTotal) || 0)) + '</strong> no total' + (f.entradaFinanceiroId ? ' · ✅ entrada lançada no Financeiro' : (paraImpressao ? '' : ' <button type="button" class="btn-edit" data-action="lancar-entrada-financiamento" style="font-size:11.5px;">Lançar entrada no Financeiro</button>')) + '</p>';
     if(!paraImpressao) h += '<p style="font-size:12.5px; margin:0 0 6px;">' + (f.liberacaoFinanceiroId ? '✅ Liberação do crédito (' + fmtBRL(f.valorTotal) + ') lançada no Caixa como movimento de financiamento.' : '💵 O dinheiro deste contrato caiu na sua conta? <button type="button" class="btn-edit" data-action="lancar-liberacao-financiamento" data-id="' + f.id + '" style="font-size:11.5px;">Lançar liberação do crédito no Caixa</button> <span style="color:var(--ink-soft); font-size:11.5px;">(entra no caixa, não conta como receita)</span>') + '</p>';
+    if(!paraImpressao) h += finCustosContratacaoHtml(f);
     h += '<p style="font-size:12px; margin:0 0 8px;">Valor financiado ' + fmtBRL(f.valorTotal) + ' · ' + (f.sistemaAmortizacao || 'Parcela informada').replace('Informado', 'Parcela informada').replace('Contrato', 'Parcelas do contrato') + ' · ' + (Number(f.taxaJuros) ? fmtNum(f.taxaJuros) + '% a.a.' : 'sem taxa informada') + ' · ' + (f.numeroParcelas || 0) + ' parcela(s) ' + ({Anual:'anuais', Semestral:'semestrais', Mensal:'mensais'}[f.periodicidade || 'Anual']) + '</p>';
     if(!cr.length){ return h + '<p style="font-size:12.5px;">Informe o número de parcelas e as datas (contratação, 1º vencimento ou data final) para montar o cronograma.</p>' + (paraImpressao ? '' : '</div>'); }
     if(cr.jurosCarencia) h += '<p style="font-size:12px; margin:0 0 8px;">Os juros da carência (' + fmtBRL(cr.jurosCarencia) + ') foram somados ao saldo e são pagos junto com as parcelas — por isso o saldo começa maior que o valor financiado.</p>';
@@ -10403,6 +10438,57 @@
     state.contasFinanceiro.push({id:'ct-liberacao-financiamento', nome:'Liberação de financiamento', subgrupoId: sg.id, criadoEm: Date.now()}); saveKey('contasFinanceiro', state.contasFinanceiro);
     return 'ct-liberacao-financiamento';
   }
+
+  // ----- custos da contratação (TAC, IOF, seguro, cartório, cota-capital descontados na liberação) -----
+  var FIN_CUSTO_TIPOS = ['Tarifa (TAC / estudo da operação)', 'IOF', 'Seguro', 'Registro em cartório', 'Cota-capital (integralização na cooperativa)', 'Outro custo'];
+  function contaTarifasFinanciamento(){
+    var c = state.contasFinanceiro.find(function(x){ return x.id === 'ct-tarifas-financiamento'; }) || state.contasFinanceiro.find(function(x){ return /tarifa/.test(semAcento(x.nome)) && /financ/.test(semAcento(x.nome)); });
+    if(c) return c.id;
+    var sg = state.subgruposFinanceiro.find(function(x){ return x.id === 'sg-custo-administrativo'; }) || state.subgruposFinanceiro.find(function(x){ return x.tipo === 'custo'; }); if(!sg) return '';
+    state.contasFinanceiro.push({id:'ct-tarifas-financiamento', nome:'Tarifas e custos de financiamento', subgrupoId: sg.id, criadoEm: Date.now()}); saveKey('contasFinanceiro', state.contasFinanceiro);
+    return 'ct-tarifas-financiamento';
+  }
+  function contaCotaCapital(){
+    var c = state.contasFinanceiro.find(function(x){ return x.id === 'ct-cota-capital'; }); if(c) return c.id;
+    var sg = state.subgruposFinanceiro.find(function(x){ return x.id === 'sg-custo-administrativo'; }) || state.subgruposFinanceiro.find(function(x){ return x.tipo === 'custo'; }); if(!sg) return '';
+    state.contasFinanceiro.push({id:'ct-cota-capital', nome:'Cota-capital em cooperativa', subgrupoId: sg.id, criadoEm: Date.now()}); saveKey('contasFinanceiro', state.contasFinanceiro);
+    return 'ct-cota-capital';
+  }
+  function ehCotaCapitalTexto(t){ return /integraliza|cota[- ]?capital|capital social|cota parte|quota/.test(semAcento(t || '')); }
+  // marca um lançamento como custo da contratação (despesa) ou como cota-capital (sai do caixa, mas não é custo)
+  function finMarcarCusto(f, fin, cota){
+    f.finId = fin.id; f.origem = f.origem || 'financiamento';
+    if(cota){ f.finMov = 'cota'; f.movFinanciamento = true; var cc = contaCotaCapital(); if(cc){ f.contaId = cc; f.categoria = 'Cota-capital em cooperativa'; } f.talhoesIds = []; f.talhaoId = ''; }
+    else { f.finMov = 'custo'; delete f.movFinanciamento; if(f.contaId === 'ct-cota-capital'){ var ct = contaTarifasFinanciamento(); if(ct){ f.contaId = ct; f.categoria = contaNome(ct); } } }
+  }
+  function finCustosDoContrato(fin){ return state.financeiro.filter(function(x){ return x.finId === fin.id && (x.finMov === 'custo' || x.finMov === 'cota'); }).sort(function(a, b){ return (a.data || '').localeCompare(b.data || ''); }); }
+  function finCandidatosCusto(fin){
+    var lib = fin.liberacaoFinanceiroId ? state.financeiro.find(function(x){ return x.id === fin.liberacaoFinanceiroId; }) : null, ref = (lib && lib.data) || fin.dataContratacao || '';
+    if(!ref) return [];
+    var ini = somarDiasISO(ref, -10), fim = somarDiasISO(ref, 15);
+    return state.financeiro.filter(function(x){
+      if(x.finId || x.tipo !== 'custo' || !x.data || x.data < ini || x.data > fim) return false;
+      var t = semAcento((x.descricao || '') + ' ' + contaNome(x.contaId));
+      return /tarifa|tac\b|iof|seguro|cartorio|registro|integraliza|cota|estudo de opera|abertura de credito/.test(t);
+    });
+  }
+  function finCustosContratacaoHtml(fin){
+    var lig = finCustosDoContrato(fin), cand = finCandidatosCusto(fin), desp = 0, cota = 0;
+    lig.forEach(function(x){ if(x.finMov === 'cota') cota += Number(x.valor) || 0; else desp += Number(x.valor) || 0; });
+    var lib = fin.liberacaoFinanceiroId ? state.financeiro.find(function(x){ return x.id === fin.liberacaoFinanceiroId; }) : null, dRef = (lib && lib.data) || fin.dataContratacao || hojeISO();
+    var h = '<div class="fcc"><div class="fcc-tit">🧾 Custos da contratação <small>tarifas, IOF, seguro, cartório e cota-capital descontados quando o dinheiro foi liberado</small></div>';
+    if(lig.length){
+      h += '<table class="sem-ordenacao fcc-t"><tbody>' + lig.map(function(x){ var ehC = x.finMov === 'cota'; return '<tr><td>' + fmtDate(x.data) + '</td><td>' + escapeHtml(x.descricao || x.categoria || '') + '</td><td>' + (ehC ? '<span class="fcc-tag cota">🏦 cota-capital · não é custo</span>' : '<span class="fcc-tag desp">despesa</span>') + '</td><td class="num">' + fmtBRL(x.valor) + '</td><td class="fcc-ac"><button type="button" class="btn-edit" data-action="fin-custo-tipo" data-id="' + x.id + '" data-fin="' + fin.id + '">' + (ehC ? 'É despesa' : 'É cota-capital') + '</button><button type="button" class="btn-edit" data-action="fin-custo-desv" data-id="' + x.id + '" title="Tira o vínculo com o contrato (não apaga o lançamento)">Desvincular</button></td></tr>'; }).join('') + '</tbody></table>';
+    }
+    if(cand.length){
+      h += '<div class="fcc-cand"><b>Encontrei lançamentos que parecem custos deste contrato:</b>' + cand.map(function(x){ var sugC = ehCotaCapitalTexto(x.descricao); return '<div class="fcc-cl"><span>' + fmtDate(x.data) + ' · ' + escapeHtml(x.descricao || '') + ' · <b>' + fmtBRL(x.valor) + '</b></span><span><button type="button" class="btn-edit" data-action="fin-custo-vinc" data-id="' + x.id + '" data-fin="' + fin.id + '" data-cota="0">Vincular como despesa</button><button type="button" class="btn-edit' + (sugC ? ' fcc-sug' : '') + '" data-action="fin-custo-vinc" data-id="' + x.id + '" data-fin="' + fin.id + '" data-cota="1">Vincular como cota-capital</button></span></div>'; }).join('') + '</div>';
+    }
+    h += '<div class="fcc-add"><select id="fcc-tipo">' + FIN_CUSTO_TIPOS.map(function(t){ return '<option>' + escapeHtml(t) + '</option>'; }).join('') + '</select><input type="number" step="0.01" min="0" id="fcc-valor" placeholder="valor R$"><input type="date" id="fcc-data" value="' + escapeHtml(dRef) + '"><button type="button" class="btn-edit" data-action="fin-custo-add" data-fin="' + fin.id + '">＋ Lançar custo</button></div>';
+    var val = Number(fin.valorTotal) || 0;
+    h += '<div class="fcc-res">Valor do contrato <b>' + fmtBRL(val) + '</b> − custos (despesa) <b>' + fmtBRL(desp) + '</b> − cota-capital <b>' + fmtBRL(cota) + '</b> = <b class="fcc-liq">' + fmtBRL(val - desp - cota) + '</b> creditado na conta' + (lib ? '' : ' <small>(lance também a liberação acima)</small>') + '</div>';
+    h += '<p class="fcc-nota">As despesas entram no custo (Relatórios, Indicadores, Livro Caixa). A cota-capital fica guardada na cooperativa em seu nome: sai do caixa, mas não é custo. Confira a data com o extrato — os descontos costumam sair no mesmo dia do crédito.</p></div>';
+    return h;
+  }
   // lança a entrada do dinheiro do crédito no caixa (movimento de financiamento)
   function lancarLiberacaoFinanciamento(fin, data){
     if(!fin || fin.liberacaoFinanceiroId || !(Number(fin.valorTotal) > 0)) return null;
@@ -11457,6 +11543,98 @@
   function mtComprasDoProduto(pid){ return (state.compras || []).filter(function(c){ return c.produtoId === pid; }).sort(function(a, b){ return (b.data || '').localeCompare(a.data || '') || (b.criadoEm || 0) - (a.criadoEm || 0); }); }
   function mtNfTexto(c){ if(!c) return ''; var f = c.fornecedorId ? (state.parceiros.find(function(p){ return p.id === c.fornecedorId; }) || {}).nome : ''; return (c.notaFiscal ? 'NF ' + c.notaFiscal : 'compra sem nº') + (f ? ' · ' + f : '') + (c.data ? ' · ' + fmtDate(c.data) : ''); }
   function mtCompraDaPeca(pc){ return pc && pc.compraId ? (state.compras || []).find(function(c){ return c.id === pc.compraId; }) || null : null; }
+  /* ---------------- Seletor "tipo C" (grupos à esquerda, tabela à direita) ----------------
+     Componente reutilizável: abre uma janela com abas de agrupamento, lista de grupos, busca e tabela ordenável.
+     O campo antigo (select) continua existindo escondido — o seletor só escolhe e preenche ele. */
+  var selC = null;
+  function selCAbrir(cfg){
+    selC = {cfg: cfg, modo: cfg.modos[0].id, grupo: cfg.grupoInicial || '*', busca: '', ord: cfg.ordemInicial || 0, dir: 1};
+    var ov = document.getElementById('selc-ov');
+    if(!ov){ ov = document.createElement('div'); ov.id = 'selc-ov'; ov.className = 'selc-ov'; document.body.appendChild(ov);
+      ov.addEventListener('click', function(e){
+        if(e.target === ov || e.target.closest('[data-selc="fechar"]')){ selCFechar(); return; }
+        var m = e.target.closest('[data-selc-modo]'); if(m){ selC.modo = m.dataset.selcModo; selC.grupo = '*'; selCDesenhar(); return; }
+        var g = e.target.closest('[data-selc-grupo]'); if(g){ selC.grupo = g.dataset.selcGrupo; selCDesenhar(); return; }
+        var o = e.target.closest('[data-selc-ord]'); if(o){ var k = Number(o.dataset.selcOrd); if(selC.ord === k) selC.dir = -selC.dir; else { selC.ord = k; selC.dir = 1; } selCDesenhar(); return; }
+        var r = e.target.closest('[data-selc-item]'); if(r){ var it = selC.vistos[Number(r.dataset.selcItem)]; var cb = selC.cfg.escolher; selCFechar(); if(it) cb(it); return; }
+      });
+      ov.addEventListener('input', function(e){ if(e.target.id === 'selc-bus'){ selC.busca = e.target.value; selCDesenharLista(); } });
+      document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && selC) selCFechar(); });
+    }
+    ov.innerHTML = '<div class="selc-jan" role="dialog"><div class="selc-cab"><b>' + escapeHtml(cfg.titulo) + '</b><button type="button" class="selc-x" data-selc="fechar" title="Fechar">✕</button></div><div class="selc-corpo"><div class="selc-esq"></div><div class="selc-dir"><div class="selc-top"><input type="search" id="selc-bus" placeholder="' + escapeHtml(cfg.busca || 'Buscar…') + '" autocomplete="off"></div><div class="selc-tab"></div></div></div>' + (cfg.rodape ? '<div class="selc-rod">' + cfg.rodape + '</div>' : '') + '</div>';
+    ov.classList.add('on'); document.body.classList.add('selc-aberto');
+    selCDesenhar();
+    setTimeout(function(){ var b = document.getElementById('selc-bus'); if(b && window.innerWidth > 700) b.focus(); }, 60);
+  }
+  function selCFechar(){ var ov = document.getElementById('selc-ov'); if(ov){ ov.classList.remove('on'); ov.innerHTML = ''; } document.body.classList.remove('selc-aberto'); selC = null; }
+  function selCModo(){ var c = selC.cfg; return c.modos.find(function(m){ return m.id === selC.modo; }) || c.modos[0]; }
+  function selCDesenhar(){
+    if(!selC) return;
+    var c = selC.cfg, md = selCModo(), esq = document.querySelector('#selc-ov .selc-esq');
+    var gr = {}, ordem = [], itens = md.itens || c.itens;
+    itens.forEach(function(it){ (md.grupoDe(it) || []).forEach(function(g){ if(!gr[g.k]){ gr[g.k] = {k: g.k, rot: g.rot, sub: g.sub || '', ord: g.ord != null ? g.ord : g.rot, n: 0}; ordem.push(g.k); } gr[g.k].n++; }); });
+    var lista = ordem.map(function(k){ return gr[k]; }).sort(function(a, b){ return typeof a.ord === 'number' && typeof b.ord === 'number' ? a.ord - b.ord : String(a.ord).localeCompare(String(b.ord), 'pt-BR'); });
+    if(selC.grupo !== '*' && !gr[selC.grupo]) selC.grupo = '*';
+    var h = c.modos.length > 1 ? '<div class="selc-modos">' + c.modos.map(function(m){ return '<button type="button" data-selc-modo="' + m.id + '" class="' + (m.id === selC.modo ? 'on' : '') + '">' + escapeHtml(m.rot) + '</button>'; }).join('') + '</div>' : '';
+    h += '<div class="selc-grupos"><button type="button" data-selc-grupo="*" class="' + (selC.grupo === '*' ? 'on' : '') + '"><span>' + escapeHtml(md.todos || 'Todos') + '</span><em>' + itens.length + '</em></button>';
+    h += lista.map(function(g){ return '<button type="button" data-selc-grupo="' + escapeHtml(g.k) + '" class="' + (selC.grupo === g.k ? 'on' : '') + '"><span>' + g.rot + (g.sub ? '<small>' + g.sub + '</small>' : '') + '</span><em>' + g.n + '</em></button>'; }).join('') + '</div>';
+    esq.innerHTML = h;
+    selCDesenharLista();
+  }
+  function selCDesenharLista(){
+    if(!selC) return;
+    var c = selC.cfg, md = selCModo(), q = semAcento(selC.busca.trim()), itens = md.itens || c.itens;
+    var vis = itens.filter(function(it){ return (selC.grupo === '*' || (md.grupoDe(it) || []).some(function(g){ return g.k === selC.grupo; })) && (!q || semAcento(it.busca).indexOf(q) !== -1); });
+    var col = c.colunas[selC.ord];
+    if(col && col.ord) vis.sort(function(a, b){ var x = col.ord(a), y = col.ord(b); var r = typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y), 'pt-BR'); return r * selC.dir; });
+    selC.vistos = vis;
+    var real = function(t){ t = String(t == null ? '' : t); if(!q) return escapeHtml(t); var i = semAcento(t).indexOf(q); return i < 0 ? escapeHtml(t) : escapeHtml(t.slice(0, i)) + '<mark>' + escapeHtml(t.slice(i, i + q.length)) + '</mark>' + escapeHtml(t.slice(i + q.length)); };
+    var h = '<table class="selc-t"><thead><tr>' + c.colunas.map(function(cl, i){ return '<th' + (cl.num ? ' class="num"' : '') + (cl.ord ? ' data-selc-ord="' + i + '" title="Ordenar"' : '') + '>' + cl.rot + (selC.ord === i ? (selC.dir > 0 ? ' ▲' : ' ▼') : '') + '</th>'; }).join('') + '</tr></thead><tbody>';
+    h += vis.map(function(it, i){ return '<tr data-selc-item="' + i + '"' + (it.atual ? ' class="atual"' : '') + '>' + c.colunas.map(function(cl){ return '<td' + (cl.num ? ' class="num"' : '') + '>' + cl.html(it, real) + '</td>'; }).join('') + '</tr>'; }).join('');
+    h += '</tbody></table>';
+    if(!vis.length) h += '<div class="selc-vazio">Nada encontrado' + (selC.busca ? ' para "' + escapeHtml(selC.busca) + '"' : '') + '.</div>';
+    var tab = document.querySelector('#selc-ov .selc-tab'); if(tab) tab.innerHTML = h;
+  }
+  // ----- peças da ordem de serviço -----
+  var MT_TIPO_PECA = [['Filtros', '🧯', /filtro/], ['Freios', '🛑', /freio|lona|pastilha/], ['Hidráulica e direção', '⚙️', /bomba|hidraul|direcao|cilindro|mangueira|comando/], ['Óleos e lubrificantes', '🛢️', /oleo|lubrax|graxa|fluido|aditivo|arla/], ['Juntas e vedação', '⭕', /junta|veda|guarni|retentor|anel|o-ring|oring/], ['Rolamentos e correias', '🔗', /rolament|correia|corrente|bucha|mancal|engrenagem|pino/], ['Pneus e rodas', '🛞', /pneu|camara|roda|aro\b/], ['Elétrica', '🔌', /bateria|lampada|farol|fusivel|rele|chicote|motor de partida|alternador/]];
+  function mtTipoPeca(p){
+    var n = semAcento(p.nome), cat = semAcento(p.categoria || '');
+    if(/defensivo|fertiliz|adjuvante|semente|insumo|foliar/.test(cat) || /herbicida|fungicida|inseticida|semente|adubo|fertiliz/.test(n)) return {k:'zz-insumos', rot:'🌱 Insumos agrícolas', ord: 99};
+    for(var i = 0; i < MT_TIPO_PECA.length; i++) if(MT_TIPO_PECA[i][2].test(n)) return {k:'t' + i, rot: MT_TIPO_PECA[i][1] + ' ' + MT_TIPO_PECA[i][0], ord: i};
+    return {k:'zz-outras', rot:'🔩 Outras peças e materiais', ord: 50};
+  }
+  function mtUsosPeca(){ var u = {}; (state.manutOS || []).forEach(function(o){ (o.pecas || []).forEach(function(pc){ if(!pc.produtoId) return; var m = state.patrimonio.find(function(x){ return x.id === o.patrimonioId; }); if(!m) return; (u[pc.produtoId] = u[pc.produtoId] || {}); u[pc.produtoId][m.nome] = 1; }); }); return u; }
+  function mtSeletorPeca(i){
+    var r = mtLerOSForm(), atual = (r.pecas || [])[i] || {}, usos = mtUsosPeca(), forn = function(c){ return c && c.fornecedorId ? ((state.parceiros.find(function(p){ return p.id === c.fornecedorId; }) || {}).nome || '') : ''; };
+    var mk = function(p, c){ var t = mtTipoPeca(p), un = p.unidade || ''; return {p: p, c: c, tipo: t, nf: c ? (c.notaFiscal || '') : '', forn: forn(c), data: c ? (c.data || '') : '', vu: c ? Number(c.valorUnitario) || 0 : null, usado: Object.keys(usos[p.id] || {}), atual: p.id === atual.produtoId && (!c || !atual.compraId || c.id === atual.compraId), busca: p.nome + ' ' + (c ? (c.notaFiscal || '') + ' ' + forn(c) : '') + ' ' + t.rot, un: un}; };
+    var porProduto = state.produtos.filter(function(p){ return !p.arquivado || p.id === atual.produtoId; }).map(function(p){ var cps = mtComprasDoProduto(p.id); return mk(p, cps[0] || null); });
+    var porCompra = [];
+    mtNotasRecentes().forEach(function(g){ g.itens.forEach(function(c){ var p = state.produtos.find(function(x){ return x.id === c.produtoId; }); if(p) porCompra.push(mk(p, c)); }); });
+    var gTipo = function(it){ return [it.tipo]; };
+    var gNota = function(it){ return it.c ? [{k: 'n' + (it.c.notaFiscal || it.c.id) + '|' + (it.c.fornecedorId || ''), rot: '🧾 ' + (it.c.notaFiscal ? 'NF ' + escapeHtml(it.c.notaFiscal) : 'compra sem nº'), sub: escapeHtml(it.forn) + (it.data ? ' · ' + fmtDate(it.data) : ''), ord: -Number(String(it.data || '0').replace(/-/g, ''))}] : []; };
+    selCAbrir({
+      titulo: 'Escolher peça ou material', busca: 'Buscar por nome, nº da nota ou fornecedor…',
+      modos: [{id:'tipo', rot:'Por tipo', itens: porProduto, grupoDe: gTipo, todos: 'Todos os itens'}, {id:'nota', rot:'Por nota', itens: porCompra, grupoDe: gNota, todos: 'Todas as notas (12 meses)'}],
+      colunas: [
+        {rot:'Peça', ord: function(it){ return it.p.nome; }, html: function(it, real){ return '<b>' + real(it.p.nome) + '</b>' + (it.usado.length ? '<small class="selc-us">🔧 já usada: ' + escapeHtml(it.usado.slice(0, 3).join(', ')) + '</small>' : ''); }},
+        {rot:'Nota', ord: function(it){ return it.data || ''; }, html: function(it, real){ return it.c ? real(it.nf ? 'NF ' + it.nf : 'sem nº') + '<small>' + real(it.forn) + (it.data ? ' · ' + fmtDate(it.data) : '') + '</small>' : '<small>sem compra registrada</small>'; }},
+        {rot:'Valor un.', num: true, ord: function(it){ return it.vu == null ? -1 : it.vu; }, html: function(it){ return it.vu == null ? '—' : fmtBRL(it.vu); }},
+        {rot:'Estoque', num: true, ord: function(it){ return Number(it.p.estoqueAtual) || 0; }, html: function(it){ var e = Number(it.p.estoqueAtual) || 0; return '<span' + (e <= 0 ? ' class="selc-neg"' : '') + '>' + fmtNum(e) + ' ' + escapeHtml(it.un) + '</span>'; }}
+      ],
+      escolher: function(it){
+        var sel = document.querySelector('.mt-os-peca[data-i="' + i + '"]'); if(!sel) return;
+        sel.value = it.p.id; sel.dispatchEvent(new Event('change', {bubbles: true}));
+        if(it.c){ var nf = document.querySelector('.mt-os-nf[data-i="' + i + '"]'); if(nf && Array.prototype.some.call(nf.options, function(o){ return o.value === it.c.id; })){ nf.value = it.c.id; mtLerOSForm(); renderManutencao(); } }
+        var q = document.querySelector('.mt-os-qtd[data-i="' + i + '"]'); if(q && !q.value) setTimeout(function(){ q.focus(); }, 50);
+      }
+    });
+  }
+  function mtBotaoPecaHtml(pc, i){
+    var p = pc.produtoId ? state.produtos.find(function(x){ return x.id === pc.produtoId; }) : null, c = p ? mtCompraDaPeca(pc) : null;
+    if(!p) return '<button type="button" class="selc-campo vazio" data-action="mt-os-escolher-peca" data-i="' + i + '"><span class="selc-ic">🔩</span><span class="selc-tx"><b>Escolher peça…</b><small>por tipo ou pela nota fiscal</small></span><span class="selc-ar">▾</span></button>';
+    var t = mtTipoPeca(p);
+    return '<button type="button" class="selc-campo" data-action="mt-os-escolher-peca" data-i="' + i + '"><span class="selc-ic">' + t.rot.split(' ')[0] + '</span><span class="selc-tx"><b>' + escapeHtml(p.nome) + '</b><small>' + (c ? escapeHtml(mtNfTexto(c)) + ' · ' : '') + 'estoque ' + fmtNum(p.estoqueAtual) + ' ' + escapeHtml(p.unidade || '') + '</small></span><span class="selc-ar">▾</span></button>';
+  }
   // notas recentes que têm itens (para "puxar peças de uma nota")
   function mtNotasRecentes(){
     var g = {}, ordem = [], lim = mtAddMeses(mtHoje(), -12);
@@ -11564,7 +11742,7 @@
       (r.pecas.length ? r.pecas : [{produtoId: '', quantidade: ''}]).forEach(function(pc, i){
         var cps = pc.produtoId ? mtComprasDoProduto(pc.produtoId) : [];
         if(pc.produtoId && pc.compraId === undefined && cps.length) pc.compraId = cps[0].id;
-        h += '<div class="mt-peca-lin"><select class="mt-os-peca" data-i="' + i + '" style="' + MT_EST + ' flex:1; max-width:520px;"><option value="">— escolha —</option>' + opcProd.map(function(p){ return '<option value="' + p.id + '"' + (p.id === pc.produtoId ? ' selected' : '') + '>' + escapeHtml(p.nome) + (p.arquivado ? ' (arquivado)' : ' — estoque ' + fmtNum(p.estoqueAtual) + ' ' + escapeHtml(p.unidade || '')) + '</option>'; }).join('') + '</select><input type="number" step="any" min="0" class="mt-os-qtd" data-i="' + i + '" value="' + escapeHtml(String(pc.quantidade || '')) + '" placeholder="qtd" style="' + MT_EST + ' width:90px;">' + (pc.produtoId ? '<select class="mt-os-nf" data-i="' + i + '" title="De qual nota fiscal veio esta peça" style="' + MT_EST + ' max-width:330px;"><option value="">— sem nota —</option>' + cps.slice(0, 12).map(function(c){ return '<option value="' + c.id + '"' + (c.id === pc.compraId ? ' selected' : '') + '>🧾 ' + escapeHtml(mtNfTexto(c)) + ' · ' + fmtNum(c.quantidade) + '</option>'; }).join('') + '</select>' : '') + '</div>';
+        h += '<div class="mt-peca-lin">' + mtBotaoPecaHtml(pc, i) + '<select class="mt-os-peca" data-i="' + i + '" style="display:none;"><option value="">— escolha —</option>' + opcProd.map(function(p){ return '<option value="' + p.id + '"' + (p.id === pc.produtoId ? ' selected' : '') + '>' + escapeHtml(p.nome) + (p.arquivado ? ' (arquivado)' : ' — estoque ' + fmtNum(p.estoqueAtual) + ' ' + escapeHtml(p.unidade || '')) + '</option>'; }).join('') + '</select><input type="number" step="any" min="0" class="mt-os-qtd" data-i="' + i + '" value="' + escapeHtml(String(pc.quantidade || '')) + '" placeholder="qtd" style="' + MT_EST + ' width:90px;">' + (pc.produtoId ? '<select class="mt-os-nf" data-i="' + i + '" title="De qual nota fiscal veio esta peça" style="' + MT_EST + ' max-width:330px;"><option value="">— sem nota —</option>' + cps.slice(0, 12).map(function(c){ return '<option value="' + c.id + '"' + (c.id === pc.compraId ? ' selected' : '') + '>🧾 ' + escapeHtml(mtNfTexto(c)) + ' · ' + fmtNum(c.quantidade) + '</option>'; }).join('') + '</select>' : '') + '</div>';
       });
       var nRec = mtNotasRecentes();
       if(nRec.length) h += '<div class="mt-puxar"><span>🧾 Puxar as peças de uma nota fiscal:</span><select id="mt-os-nota" style="' + MT_EST + ' max-width:420px;"><option value="">— escolha a nota —</option>' + nRec.map(function(g){ return '<option value="' + escapeHtml(g.k) + '">' + escapeHtml(mtNfTexto(g.c0)) + ' · ' + g.itens.length + ' item(ns)</option>'; }).join('') + '</select><button type="button" class="btn-edit" data-action="mt-os-puxar-nota">+ Adicionar itens da nota</button></div>';
@@ -11756,6 +11934,7 @@
       var ln = parseFloat(String(lt).replace(',', '.')); if(mtUsaKm(mq3)) pb.baseKm = isNaN(ln) ? null : ln; else pb.baseHoras = isNaN(ln) ? null : ln;
       saveKey('manutPlanos', state.manutPlanos); renderManutencao(); return true;
     }
+    if(action === 'mt-os-escolher-peca'){ mtSeletorPeca(Number(btn.dataset.i)); return true; }
     if(action === 'mt-os-add-peca'){ var r = mtLerOSForm(); r.pecas.push({produtoId: '', quantidade: ''}); renderManutencao(); return true; }
     if(action === 'mt-os-salvar'){
       var r2 = mtLerOSForm(), mq4 = state.patrimonio.find(function(x){ return x.id === id; }), modo = btn.dataset.concluir === '1' ? 'fim' : (btn.dataset.concluir === 'agendar' ? 'agendar' : 'exec');
@@ -13280,7 +13459,7 @@
       html += '<div class="paper" style="padding:16px 18px; margin-bottom:16px; border-left:4px solid #4F95B8;"><div style="font-family:\'Zilla Slab\',serif; font-size:18px; font-weight:700; color:#2F6F8F; margin-bottom:8px;">🏦 MOVIMENTO DE FINANCIAMENTOS <span style="font-size:12px; font-family:inherit; color:var(--ink-soft); font-weight:500;">— entra e sai do caixa, mas não é receita nem custo</span></div>';
       html += '<div class="table-wrap"><table><thead><tr><th>Data</th><th>Movimento</th><th class="num">Valor</th></tr></thead><tbody>';
       movF.slice().sort(function(a2, b2){ return (a2.data || '').localeCompare(b2.data || ''); }).forEach(function(f){ var lib = f.finMov === 'liberacao'; html += '<tr><td>' + fmtDate(f.data) + '</td><td>' + escapeHtml(f.descricao || '') + '</td><td class="num ' + (lib ? 'growth' : 'cost') + '">' + (lib ? '+ ' : '− ') + fmtBRL(f.valor) + '</td></tr>'; });
-      html += '<tr style="font-weight:700; border-top:2px solid var(--paper-line);"><td></td><td>Crédito recebido ' + fmtBRL(libT) + ' · devolvido (amortização) ' + fmtBRL(amoT) + '</td><td class="num">' + fmtBRL(libT - amoT) + '</td></tr></tbody></table></div>';
+      html += '<tr style="font-weight:700; border-top:2px solid var(--paper-line);"><td></td><td>Crédito recebido ' + fmtBRL(libT) + ' · saídas (amortização e cota-capital) ' + fmtBRL(amoT) + '</td><td class="num">' + fmtBRL(libT - amoT) + '</td></tr></tbody></table></div>';
       html += '<p style="font-size:11.5px; color:var(--ink-soft); margin:8px 0 0;">Os <b>juros</b> das parcelas estão nas despesas (conta "Juros de financiamento"), porque esses sim são custo.</p></div>';
     }
     html += '<div class="paper note-box">Este relatório considera apenas lançamentos do Financeiro marcados como "Pago" e vinculados a uma Conta (cadastrada pelo botão "+" no formulário de Lançamentos). Lançamentos ainda pendentes (contas a pagar/receber) não entram aqui — acompanhe-os nas abas Contas a Pagar e Contas a Receber.</div>';
@@ -17141,6 +17320,25 @@
       fEn.entradaFinanceiroId = uid();
       state.financeiro.push({id: fEn.entradaFinanceiroId, origem: 'financiamento', contaId: fEn.contaId, tipo: contaTipo(fEn.contaId), categoria: ctEn ? ctEn.nome : '', valor: Number(fEn.valorEntrada), quantidade: 0, peso: 0, unidade: '', status: 'Pago', data: dEn, vencimento: '', talhoesIds: [], talhaoId: '', parceiroId: '', membroId: '', descricao: 'Entrada - ' + fEn.banco + (fEn.numeroContrato ? ' - Contrato ' + fEn.numeroContrato : '') + (fEn.observacao ? ' (' + fEn.observacao.split(' Parcela')[0].slice(0, 40) + ')' : ''), criadoEm: Date.now()});
       saveKey('financeiro', state.financeiro); saveKey('financiamentos', state.financiamentos); renderAll(); return;
+    }
+    if(action === 'fin-custo-add' || action === 'fin-custo-vinc' || action === 'fin-custo-tipo' || action === 'fin-custo-desv'){
+      var finC = state.financiamentos.find(function(x){ return x.id === btn.dataset.fin; });
+      if(action === 'fin-custo-add'){
+        if(!finC) return;
+        var tC = (document.getElementById('fcc-tipo') || {}).value || 'Outro custo', vC = parseFloat((document.getElementById('fcc-valor') || {}).value), dC = (document.getElementById('fcc-data') || {}).value || hojeISO();
+        if(!(vC > 0)){ alert('Informe o valor.'); return; }
+        if(periodoFechado(dC)){ alert('O mês de ' + fmtDate(dC) + ' está fechado no Financeiro. Reabra-o antes.'); return; }
+        var ehCota = /^Cota-capital/.test(tC), cidC = contaTarifasFinanciamento();
+        var nf = {id: uid(), origem: 'financiamento', contaId: cidC, tipo: 'custo', categoria: contaNome(cidC), valor: Math.round(vC * 100) / 100, quantidade: 0, peso: 0, unidade: '', status: 'Pago', data: dC, vencimento: dC, talhaoId: '', talhoesIds: [], destino: 'geral', parceiroId: '', membroId: '',
+          descricao: tC.replace(/ \(.*\)$/, '') + ' - ' + (finC.banco || '') + (finC.numeroContrato ? ' - Contrato ' + finC.numeroContrato : ''), criadoEm: Date.now()};
+        finMarcarCusto(nf, finC, ehCota); state.financeiro.push(nf);
+      } else {
+        var fx = state.financeiro.find(function(x){ return x.id === id; }); if(!fx) return;
+        if(action === 'fin-custo-vinc'){ if(!finC) return; finMarcarCusto(fx, finC, btn.dataset.cota === '1'); }
+        else if(action === 'fin-custo-tipo'){ if(!finC) return; finMarcarCusto(fx, finC, fx.finMov !== 'cota'); }
+        else { if(fx.finMov === 'cota'){ delete fx.movFinanciamento; var ctD = contaTarifasFinanciamento(); if(ctD){ fx.contaId = ctD; fx.categoria = contaNome(ctD); } } delete fx.finMov; delete fx.finId; }
+      }
+      saveKey('financeiro', state.financeiro); renderAll(); return;
     }
     if(action === 'lancar-liberacao-financiamento'){
       var fLb = state.financiamentos.find(function(x){ return x.id === (id || financiamentoCronogramaId); }); if(!fLb) return;
