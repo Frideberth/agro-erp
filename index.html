@@ -599,6 +599,26 @@
   .fcc-cand{background:#FFF8E6; border:1px solid #E9C98A; border-radius:10px; padding:8px 10px; font-size:12.5px; margin-bottom:8px;} .fcc-cl{display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; align-items:center; padding:5px 0; border-top:1px dashed #E9C98A;} .fcc-cl:first-of-type{border-top:0;} .fcc-cl .btn-edit{font-size:11.5px; margin-left:4px;} .fcc-sug{border-color:#2F6F8F !important; color:#2F6F8F !important; font-weight:700;}
   .fcc-add{display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin:4px 0 8px;} .fcc-add select, .fcc-add input{font:inherit; font-size:12.5px; padding:6px 8px; border:1px solid var(--paper-line); border-radius:8px; background:#fff;} .fcc-add input[type=number]{width:120px;}
   .fcc-res{font-size:13px; padding:8px 10px; background:#fff; border-radius:8px; border:1px solid var(--paper-line);} .fcc-liq{color:#3F6B1E; font-size:14px;} .fcc-nota{font-size:11.5px; color:var(--ink-soft); margin:6px 0 0;}
+  /* ---------- Compras e NF-e: cartões ---------- */
+  .cp-aviso{display:flex; gap:10px; align-items:center; flex-wrap:wrap; padding:10px 14px; margin:0 0 14px; background:#E6F1F7; border:1px solid #B9D6E6; border-radius:12px; font-size:13px; color:var(--ink);} .cp-aviso span{flex:1; min-width:200px;}
+  .cp-barra{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:6px 0 8px;} .cp-barra .tl-busca{flex:1; min-width:220px;} .cp-vistas button{white-space:nowrap;}
+  .cp-mes-cab{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin:16px 2px 8px; color:var(--paper);} .cp-mes-cab b{font-size:15px;} .cp-mes-cab span{font-size:12px; color:#C9D0B4;}
+  .cpn-grade{display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:10px; align-items:start;}
+  .cpn-card{background:var(--paper); border:1px solid var(--paper-line); border-radius:14px; box-shadow:var(--shadow); overflow:hidden;} .cpn-card.aberto{grid-column:1/-1; border:2px solid #7FA36D;} .cpn-card.cpn-alerta{border-color:#E9C98A;}
+  .cpn-topo{display:flex; gap:10px; align-items:center; padding:12px 14px; cursor:pointer;} .cpn-topo:hover{background:#F0EEDD;}
+  .cpn-ic{width:36px; height:36px; border-radius:10px; background:#EEF0E2; display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0;}
+  .cpn-tx{flex:1; min-width:0;} .cpn-tx b{display:block; font-size:13.5px; line-height:1.25;} .cpn-tx small{display:block; font-size:11.5px; color:var(--ink-soft); margin-top:2px;}
+  .cpn-val{text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:3px;} .cpn-val b{font-size:14.5px; color:var(--cost-dark, #9A3B2A); white-space:nowrap;}
+  .cpn-d{font-size:10.5px; font-weight:700; padding:2px 8px; border-radius:99px; white-space:nowrap;} .cpn-d-cp{background:#E3F1D6; color:#3F6B1E;} .cpn-d-col{background:#DDEEF6; color:#2F6F8F;} .cpn-d-mix{background:#FFF1D6; color:#8A6514;} .cpn-d-pend{background:#FFF1D6; color:#8A6514;}
+  .cpn-seta{color:var(--ink-soft); font-size:13px;}
+  .cpn-chips{display:flex; flex-wrap:wrap; gap:4px; padding:0 14px 12px;} .cpn-vazio{font-size:12px; color:var(--ink-soft); padding:0 14px 12px;}
+  .cpn-tab{width:100%; font-size:13px;} .cpn-tab td{vertical-align:top;} .cpn-tab td small{display:block; font-size:11px; color:var(--ink-soft);} .cpn-tab tfoot td{font-weight:600; border-top:2px solid var(--paper-line); padding:8px 14px;} .cpn-tab th:first-child, .cpn-tab td:first-child{padding-left:14px;}
+  .tl-kpi > div{min-width:0;} .tl-kpi b{overflow-wrap:anywhere;} .cpn-ac{text-align:right; width:44px;}
+  .cpn-obs{font-size:12px; color:#8A6514; background:#FFF8E6; padding:8px 14px;} .cpn-rod{font-size:11.5px; color:var(--ink-soft); padding:8px 14px 12px; border-top:1px solid #ECEADB;} .cpn-chave{font-family:monospace; font-size:10.5px; word-break:break-all;}
+  .cpf-grade{display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:10px;} .cpf-card{background:var(--paper); border:1px solid var(--paper-line); border-radius:14px; padding:12px 14px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:6px;}
+  .cpf-topo{display:flex; gap:10px; align-items:center;} .cpf-topo b{font-size:13.5px; line-height:1.25;} .cpf-val{font-size:18px; font-weight:800; color:var(--cost-dark, #9A3B2A);} .cpf-val small{display:block; font-size:11.5px; font-weight:500; color:var(--ink-soft);}
+  .cpf-bar{height:6px; background:#ECEADB; border-radius:99px; overflow:hidden;} .cpf-bar span{display:block; height:100%; background:#C0705A;} .cpf-lin{font-size:12px; color:var(--ink-soft);} .cpf-top{color:var(--ink);}
+  @media (max-width:560px){ .cpn-grade, .cpf-grade{grid-template-columns:1fr;} .cpn-val b{font-size:13.5px;} }
   /* ---------- Seletor tipo C (grupos à esquerda, tabela à direita) ---------- */
   .selc-campo{display:flex; align-items:center; gap:9px; flex:1; min-width:240px; max-width:560px; padding:6px 10px; border:1px solid var(--paper-line); border-radius:10px; background:#fff; cursor:pointer; font:inherit; text-align:left; color:var(--ink);}
   .selc-campo:hover{border-color:#4E7A2E;} .selc-campo .selc-ic{width:30px; height:30px; border-radius:8px; background:var(--paper-2); display:flex; align-items:center; justify-content:center; font-size:16px; flex-shrink:0;}
@@ -6334,6 +6354,83 @@
     renderEmbalagensProduto();
   }
 
+  /* ---------- Compras e NF-e: visões em cartões (notas, itens, fornecedores) ---------- */
+  var cpVista = (function(){ try{ var v = localStorage.getItem('agro-cp-vista'); return v === 'itens' || v === 'fornec' ? v : 'notas'; }catch(e){ return 'notas'; } })();
+  var cpAnoSel = String(new Date().getFullYear()), cpNotaAberta = {}, cpBuscaTxt = '';
+  function cpAnos(){ var a = {}; a[String(new Date().getFullYear())] = 1; state.compras.forEach(function(c){ if(c.data) a[c.data.slice(0, 4)] = 1; }); state.notasFiscaisImportadas.forEach(function(n){ var d = n.dataEmissao || n.dataImportacao; if(d) a[d.slice(0, 4)] = 1; }); return Object.keys(a).filter(function(x){ return /^\d{4}$/.test(x); }).sort().reverse(); }
+  function cpNoAno(d){ return cpAnoSel === 'todos' || String(d || '').slice(0, 4) === cpAnoSel; }
+  function cpComprasFiltradas(){ return state.compras.filter(function(c){ return cpNoAno(c.data); }); }
+  function cpNormForn(t){ return semAcento(t || '').replace(/[^a-z0-9]/g, ''); }
+  // junta as notas: importadas (SEFAZ/XML) + compras manuais com nº de nota
+  function cpNotas(){
+    var mapa = {}, lista = [];
+    state.notasFiscaisImportadas.forEach(function(n){ var k = String(n.numero || '').replace(/^0+/, '') + '|' + cpNormForn(n.fornecedorNome); var o = {k: k, chave: n.chave || '', numero: n.numero || '', forn: n.fornecedorNome || '', data: n.dataEmissao || (n.dataImportacao || '').slice(0, 10), importadaEm: (n.dataImportacao || '').slice(0, 10), valor: Number(n.valorTotal) || 0, qtdItens: n.qtdItens, destinos: n.destinos || [], itens: [], origem: 'importada'}; mapa[k] = o; lista.push(o); });
+    state.compras.forEach(function(c){
+      if(!c.notaFiscal) return;
+      var fn = c.fornecedorId ? parceiroNome(c.fornecedorId) : '', k = String(c.notaFiscal).replace(/^0+/, '') + '|' + cpNormForn(fn);
+      var o = mapa[k];
+      if(!o){ o = lista.find(function(x){ return String(x.numero).replace(/^0+/, '') === String(c.notaFiscal).replace(/^0+/, '') && (!fn || !x.forn); }); }
+      if(!o){ o = {k: k, chave: '', numero: c.notaFiscal, forn: fn, data: c.data || '', importadaEm: '', valor: 0, destinos: ['compra'], itens: [], origem: 'manual'}; mapa[k] = o; lista.push(o); }
+      o.itens.push(c);
+    });
+    lista.forEach(function(o){ if(o.origem === 'manual') o.valor = o.itens.reduce(function(s2, c){ return s2 + (Number(c.valorTotal) || 0); }, 0); if(!o.data && o.itens[0]) o.data = o.itens[0].data || ''; });
+    return lista.filter(function(o){ return cpNoAno(o.data); }).sort(function(a, b){ return (b.data || '').localeCompare(a.data || ''); });
+  }
+  function cpBarraHtml(){
+    var h = '<div class="cp-barra"><div class="tl-vista cp-vistas">' + [['notas','🧾 Notas fiscais'], ['itens','📦 Itens comprados'], ['fornec','🏢 Por fornecedor']].map(function(v){ return '<button type="button" data-action="cp-vista" data-v="' + v[0] + '" class="' + (cpVista === v[0] ? 'on' : '') + '">' + v[1] + '</button>'; }).join('') + '</div>';
+    h += '<input type="search" id="cp-busca" class="tl-busca" placeholder="🔍 Buscar produto, fornecedor ou nº da nota…" value="' + escapeHtml(cpBuscaTxt) + '" autocomplete="off"></div>';
+    h += '<div class="tl-tools">' + cpAnos().concat(['todos']).map(function(a){ return '<button type="button" class="tl-chip' + (cpAnoSel === a ? ' on' : '') + '" data-action="cp-ano" data-ano="' + a + '">' + (a === 'todos' ? 'Todos os anos' : a) + '</button>'; }).join('') + '</div>';
+    return h;
+  }
+  function cpIconeProduto(pid){ var p = state.produtos.find(function(x){ return x.id === pid; }); return p ? pdTipo(p) : {ic:'📦', cor:'#8B8368'}; }
+  function cpNotasHtml(){
+    var notas = cpNotas(), h = '';
+    if(!notas.length) return '<div class="paper empty-state">Nenhuma nota fiscal ' + (cpAnoSel === 'todos' ? '' : 'em ' + cpAnoSel + ' ') + 'ainda. Use <b>☁️ Importar notas SEFAZ</b> ou <b>📄 Importar XML</b> lá em cima.</div>';
+    var mes = null;
+    notas.forEach(function(n){
+      var k = (n.data || '').slice(0, 7) || 'sem data';
+      if(k !== mes){ if(mes !== null) h += '</div>'; mes = k; var tm = notas.filter(function(x){ return ((x.data || '').slice(0, 7) || 'sem data') === k; }); h += '<div class="cp-mes-cab"><b>' + (k === 'sem data' ? 'Sem data' : MESES[parseInt(k.slice(5, 7), 10) - 1] + ' ' + k.slice(0, 4)) + '</b><span>' + tm.length + ' nota(s) · ' + fmtBRL(tm.reduce(function(s2, x){ return s2 + x.valor; }, 0)) + '</span></div><div class="cpn-grade">'; }
+      var aberto = !!cpNotaAberta[n.k], dest = n.destinos.length > 1 ? ['Misto', 'cpn-d-mix'] : (n.destinos[0] === 'colheita' ? ['Colheita', 'cpn-d-col'] : ['Compra', 'cpn-d-cp']);
+      var nomesBusca = n.itens.map(function(c){ return produtoNome(c.produtoId); }).join(' ');
+      var semItens = !n.itens.length, pend = n.itens.some(function(c){ return c.status === 'Pendente'; });
+      h += '<article class="cpn-card' + (aberto ? ' aberto' : '') + (semItens && n.destinos[0] !== 'colheita' ? ' cpn-alerta' : '') + '" data-cp-busca="' + escapeHtml(semAcento(n.forn + ' ' + n.numero + ' ' + nomesBusca)) + '">';
+      h += '<div class="cpn-topo" data-action="cp-nota" data-k="' + escapeHtml(n.k) + '" title="' + (aberto ? 'Fechar' : 'Ver os produtos desta nota') + '"><span class="cpn-ic">🧾</span><div class="cpn-tx"><b>' + escapeHtml(n.forn || 'Fornecedor não informado') + '</b><small>NF ' + escapeHtml(n.numero || '—') + (n.data ? ' · ' + fmtDate(n.data) : '') + (n.origem === 'manual' ? ' · lançada à mão' : '') + '</small></div><div class="cpn-val"><b>' + fmtBRL(n.valor) + '</b><span class="cpn-d ' + dest[1] + '">' + dest[0] + '</span>' + (pend ? '<span class="cpn-d cpn-d-pend">a receber</span>' : '') + '</div><span class="cpn-seta">' + (aberto ? '▾' : '▸') + '</span></div>';
+      if(!aberto){
+        if(n.itens.length) h += '<div class="cpn-chips">' + n.itens.slice(0, 3).map(function(c){ var t = cpIconeProduto(c.produtoId); return '<span class="di-prod">' + t.ic + ' ' + escapeHtml(produtoNome(c.produtoId)) + ' <b>× ' + fmtNum(c.quantidade) + '</b></span>'; }).join('') + (n.itens.length > 3 ? '<span class="di-prod">+' + (n.itens.length - 3) + '</span>' : '') + '</div>';
+        else h += '<div class="cpn-vazio">' + (n.destinos[0] === 'colheita' ? '🌾 Itens lançados como entrada de colheita' : '⚠️ Nenhum produto desta nota está nas compras (pode ter sido removido)') + '</div>';
+      } else {
+        if(n.itens.length){
+          h += '<div class="table-wrap"><table class="sem-ordenacao cpn-tab"><thead><tr><th>Produto</th><th class="num">Qtd</th><th class="num">Valor un.</th><th class="num">Total</th><th></th></tr></thead><tbody>';
+          n.itens.forEach(function(c){ var pr = state.produtos.find(function(x){ return x.id === c.produtoId; }), t = cpIconeProduto(c.produtoId); h += '<tr><td>' + t.ic + ' <b>' + escapeHtml(pr ? pr.nome : '—') + '</b>' + (c.status === 'Pendente' ? ' <span class="cpn-d cpn-d-pend">a receber</span>' : '') + (c.contaId ? '<small>' + escapeHtml(contaNome(c.contaId)) + '</small>' : '') + '</td><td class="num">' + fmtNum(c.quantidade) + ' ' + escapeHtml(pr ? unidadeControle(pr) : '') + (c.embalagemNome ? '<small>' + fmtNum(c.qtdEmbalagens) + ' ' + escapeHtml(c.embalagemNome) + '</small>' : '') + '</td><td class="num">' + fmtBRL(c.valorUnitario) + '</td><td class="num"><b>' + fmtBRL(c.valorTotal) + '</b></td><td class="cpn-ac"><button type="button" class="tl-btn fn-ed" data-action="edit-compra" data-id="' + c.id + '" title="Editar">✏️</button></td></tr>'; });
+          var somaIt = n.itens.reduce(function(s2, c){ return s2 + (Number(c.valorTotal) || 0); }, 0);
+          h += '</tbody><tfoot><tr><td colspan="3">' + n.itens.length + ' produto(s)' + (n.origem === 'importada' && n.qtdItens != null && n.qtdItens !== n.itens.length ? ' <small>(a nota tem ' + n.qtdItens + ' item(ns))</small>' : '') + '</td><td class="num"><b>' + fmtBRL(somaIt) + '</b></td><td></td></tr></tfoot></table></div>';
+          if(n.origem === 'importada' && Math.abs(somaIt - n.valor) > 0.05) h += '<div class="cpn-obs">A soma dos produtos (' + fmtBRL(somaIt) + ') é diferente do total da nota (' + fmtBRL(n.valor) + ') — frete, desconto, impostos ou itens que não foram trazidos.</div>';
+        } else h += '<div class="cpn-vazio">' + (n.destinos[0] === 'colheita' ? '🌾 Os itens desta nota foram lançados como entrada de colheita (Colheita e Vendas).' : '⚠️ Nenhum produto desta nota está nas compras. Pode ter sido removido depois da importação.') + '</div>';
+        h += '<div class="cpn-rod">' + (n.importadaEm ? 'Importada em ' + fmtDate(n.importadaEm) : 'Lançada à mão') + (n.chave ? ' · chave <span class="cpn-chave">' + escapeHtml(n.chave) + '</span>' : '') + '</div>';
+      }
+      h += '</article>';
+    });
+    if(mes !== null) h += '</div>';
+    return h;
+  }
+  function cpFornecHtml(){
+    var g = {};
+    cpComprasFiltradas().forEach(function(c){ var k = c.fornecedorId || '-'; if(!g[k]) g[k] = {id: k, nome: c.fornecedorId ? parceiroNome(c.fornecedorId) : 'Sem fornecedor', total: 0, itens: 0, notas: {}, ult: '', prods: {}}; var o = g[k]; o.total += Number(c.valorTotal) || 0; o.itens++; if(c.notaFiscal) o.notas[c.notaFiscal] = 1; if((c.data || '') > o.ult) o.ult = c.data || ''; var pn = produtoNome(c.produtoId); o.prods[pn] = (o.prods[pn] || 0) + (Number(c.valorTotal) || 0); });
+    var l = Object.keys(g).map(function(k){ return g[k]; }).sort(function(a, b){ return b.total - a.total; });
+    if(!l.length) return '<div class="paper empty-state">Nenhuma compra ' + (cpAnoSel === 'todos' ? '' : 'em ' + cpAnoSel) + '.</div>';
+    var tot = l.reduce(function(s2, o){ return s2 + o.total; }, 0);
+    return '<div class="cpf-grade">' + l.map(function(o){ var top = Object.keys(o.prods).sort(function(a, b){ return o.prods[b] - o.prods[a]; }).slice(0, 3); var pct = tot ? o.total / tot * 100 : 0;
+      return '<article class="cpf-card" data-cp-busca="' + escapeHtml(semAcento(o.nome + ' ' + Object.keys(o.prods).join(' '))) + '"><div class="cpf-topo"><span class="cpn-ic">🏢</span><b>' + escapeHtml(o.nome) + '</b></div><div class="cpf-val">' + fmtBRL(o.total) + '<small>' + fmtNum(Math.round(pct)) + '% das compras' + (cpAnoSel === 'todos' ? '' : ' de ' + cpAnoSel) + '</small></div><div class="cpf-bar"><span style="width:' + Math.max(2, pct).toFixed(1) + '%"></span></div><div class="cpf-lin">' + Object.keys(o.notas).length + ' nota(s) · ' + o.itens + ' item(ns) · última ' + (o.ult ? fmtDate(o.ult) : '—') + '</div>' + (top.length ? '<div class="cpf-lin cpf-top">Mais comprado: ' + top.map(escapeHtml).join(', ') + '</div>' : '') + '</article>'; }).join('') + '</div>';
+  }
+  document.addEventListener('input', function(e){
+    if(!e.target || e.target.id !== 'cp-busca') return;
+    cpBuscaTxt = e.target.value; cpAplicarBusca();
+  });
+  function cpAplicarBusca(){
+    var q = semAcento(cpBuscaTxt.trim());
+    document.querySelectorAll('#tab-compras [data-cp-busca]').forEach(function(el){ el.style.display = !q || el.getAttribute('data-cp-busca').indexOf(q) !== -1 ? '' : 'none'; });
+    document.querySelectorAll('#tab-compras .cpn-grade, #tab-compras .fn-lista').forEach(function(gr){ var vis = Array.prototype.some.call(gr.children, function(c){ return c.style.display !== 'none'; }); gr.style.display = vis ? '' : 'none'; var cab = gr.previousElementSibling; if(cab && (cab.classList.contains('cp-mes-cab') || cab.classList.contains('cp-mes'))) cab.style.display = vis ? '' : 'none'; });
+  }
   /* ---------------- Compras (entrada de estoque + despesa automática) ---------------- */
   var comprasFeedLimite = 50;
   function renderCompras(){
@@ -6345,61 +6442,23 @@
     var html = '';
     if(!nfeTelaFocoAtiva){
     var anoCp = hojeISO().slice(0, 4), cpAno = state.compras.filter(function(c){ return String(c.data || '').slice(0, 4) === anoCp; });
-    html += uiHead('Compras e NF-e', 'Notas da SEFAZ, XML, compras manuais e entrada no estoque — cada compra vira despesa no Financeiro');
+    var anoCp = hojeISO().slice(0, 4), cpAnoL = state.compras.filter(function(c){ return String(c.data || '').slice(0, 4) === anoCp; });
+    var resAg = (state.sefazResumos || []).filter(function(r){ return r.status === 'aguardando' || r.status === 'ciencia'; }).length, sefazEsp = resAg + (sefazDocumentosAcumulados || []).length;
+    html += uiHead('Compras e NF-e', 'Notas da SEFAZ, XML, compras manuais e entrada no estoque — cada compra vira despesa no Financeiro', '<button type="button" class="tl-btn tl-pri" data-action="abrir-secao-nfe" data-secao="compra">📝 Nova compra manual</button><button type="button" class="tl-btn" data-action="abrir-secao-nfe" data-secao="xml">📄 Importar XML</button><button type="button" class="tl-btn" data-action="abrir-secao-nfe" data-secao="sefaz">☁️ Importar notas SEFAZ</button>');
     html += uiKpis([
-      {ic:'🧾', v: state.compras.length, t:'compras registradas · ' + state.notasFiscaisImportadas.length + ' nota(s) importada(s)'},
-      {ic:'💸', bg:'#FBE3DE', v: fmtBRL(cpAno.reduce(function(s2, c){ return s2 + (Number(c.valorTotal) || 0); }, 0)), t:'comprado em ' + anoCp + ' (' + cpAno.length + ')', cls:'fn-neg'},
-      {ic:'📦', bg:'#FFF1D6', v: fmtBRL(totalComprado), t:'total comprado (todos os anos)'},
+      {ic:'🧾', v: state.notasFiscaisImportadas.length, t:'nota(s) importada(s) · ' + state.compras.length + ' item(ns) comprado(s)'},
+      {ic:'💸', bg:'#FBE3DE', v: fmtBRL(cpAnoL.reduce(function(s2, c){ return s2 + (Number(c.valorTotal) || 0); }, 0)), t:'comprado em ' + anoCp + ' (' + cpAnoL.length + ' itens)', cls:'fn-neg'},
+      {ic: sefazEsp ? '☁️' : '✅', bg: sefazEsp ? '#DDEEF6' : '#E3F1D6', v: sefazEsp, t:'nota(s) da SEFAZ esperando você', cls: sefazEsp ? 'fn-neg' : ''},
       {ic: comprasPendentes ? '🚚' : '✅', bg: comprasPendentes ? '#FFF1D6' : '#E3F1D6', v: comprasPendentes, t:'aguardando recebimento', cls: comprasPendentes ? 'fn-neg' : ''}
     ]);
-
-    if(state.notasFiscaisImportadas.length){
-      var notasOrdenadas = state.notasFiscaisImportadas.slice().sort(function(a,b){ return (b.dataImportacao||'').localeCompare(a.dataImportacao||''); });
-      var notasParaMostrar = notasHistoricoAberto ? notasOrdenadas : notasOrdenadas.slice(0, 8);
-      html += '<div class="section-title" style="margin-top:0;">Notas importadas</div>';
-      html += '<div class="paper table-wrap"><table><thead><tr><th>Importada em</th><th>Nº nota</th><th>Fornecedor</th><th>Itens</th><th>Valor total</th><th>Destino</th></tr></thead><tbody>';
-      notasParaMostrar.forEach(function(n){
-        var destinoLabel = '—', destinoCor = '#C9C3A4';
-        if(n.destinos && n.destinos.length){
-          if(n.destinos.length > 1){ destinoLabel = 'Misto'; destinoCor = '#C98A2B'; }
-          else if(n.destinos[0] === 'colheita'){ destinoLabel = 'Colheita'; destinoCor = '#3B6EA5'; }
-          else { destinoLabel = 'Compra'; destinoCor = '#7FA36D'; }
-        }
-        html += '<tr>';
-        html += '<td>' + (n.dataImportacao ? fmtDate(n.dataImportacao.slice(0,10)) : '—') + '</td>';
-        html += '<td>' + escapeHtml(n.numero || '—') + '</td>';
-        html += '<td>' + escapeHtml(n.fornecedorNome || '—') + '</td>';
-        html += '<td class="num">' + (n.qtdItens !== undefined ? n.qtdItens : '—') + '</td>';
-        html += '<td class="num">' + (n.valorTotal !== undefined ? fmtBRL(n.valorTotal) : '—') + '</td>';
-        html += '<td><span class="badge" style="background:' + destinoCor + '; color:#fff;">' + destinoLabel + '</span></td>';
-        html += '</tr>';
-      });
-      html += '</tbody></table></div>';
-      if(notasOrdenadas.length > 8){
-        html += '<button type="button" class="btn" data-action="toggle-notas-historico" style="margin:4px 0 16px;">' + (notasHistoricoAberto ? '▲ Ver só as recentes' : '▼ Ver todas (' + notasOrdenadas.length + ')') + '</button>';
-      }
-    }
-    } // fim do "if(!nfeTelaFocoAtiva)" dos stat-cards/notas-importadas
+    if(sefazEsp) html += '<div class="cp-aviso">☁️ <span>' + (resAg ? '<b>' + resAg + '</b> nota(s) chegaram só como resumo (falta dar ciência e baixar)' : '') + (resAg && sefazDocumentosAcumulados.length ? ' · ' : '') + (sefazDocumentosAcumulados.length ? '<b>' + sefazDocumentosAcumulados.length + '</b> nota(s) completa(s) prontas para trazer' : '') + '</span><button type="button" class="tl-btn" data-action="abrir-secao-nfe" data-secao="sefaz">Abrir SEFAZ →</button></div>';
+    } // fim do "if(!nfeTelaFocoAtiva)" dos quadros
 
     if(nfeTelaFocoAtiva){
       html += '<button type="button" class="btn-cancel" data-action="sair-foco-nfe" style="margin-bottom:16px;">← Voltar</button>';
     } else {
 
-    var botoesNfeSecao = [
-      {chave: 'compra', label: 'Nova compra manual', icone: '📝'},
-      {chave: 'xml', label: 'Importar XML', icone: '📄'},
-      {chave: 'sefaz', label: 'Importar notas SEFAZ', icone: '☁️'}
-    ];
-    html += '<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:12px; margin-bottom:20px;">';
-    botoesNfeSecao.forEach(function(b){
-      var ativo = nfeSecaoAtiva === b.chave;
-      html += '<button type="button" class="paper" data-action="abrir-secao-nfe" data-secao="' + b.chave + '" style="padding:16px; text-align:center; cursor:pointer; border:2px solid ' + (ativo ? 'var(--accent)' : 'var(--paper-line)') + '; background:' + (ativo ? 'var(--paper-2)' : 'var(--paper)') + '; font-family:inherit;">';
-      html += '<div style="font-size:22px; margin-bottom:6px;">' + b.icone + '</div>';
-      html += '<div style="font-size:13px; font-weight:600; color:var(--ink);">' + b.label + '</div>';
-      html += '</button>';
-    });
-    html += '</div>';
-    } // fim do else (nav buttons só aparecem fora do modo focado)
+    } // fim do else (os botões de compra/XML/SEFAZ ficam no cabeçalho)
 
     if(!nfeTelaFocoAtiva && editingRecord && nfeSecaoAtiva !== 'compra') nfeSecaoAtiva = 'compra';
 
@@ -6635,18 +6694,23 @@
     }
 
     if(!nfeTelaFocoAtiva){
+    html += cpBarraHtml();
+    if(cpVista === 'notas') html += cpNotasHtml();
+    else if(cpVista === 'fornec') html += cpFornecHtml();
+    else {
     html += '<div class="paper">';
-    if(!state.compras.length){
+    if(!cpComprasFiltradas().length){
       html += '<div class="empty-state">Nenhuma compra registrada ainda.</div>';
     } else {
-      html += '<div class="tl-tools" style="padding:12px 14px 0;"><input type="text" id="search-compras" class="tl-busca" placeholder="🔍 Buscar produto, fornecedor..."><span style="font-size:12px; color:var(--ink-soft);">' + state.compras.length + ' compra(s) registrada(s)</span></div>';
+
       var mesCp = null;
-      state.compras.slice().sort(function(a, b){ return (b.data || '').localeCompare(a.data || '') || (b.criadoEm || 0) - (a.criadoEm || 0); }).slice(0, comprasFeedLimite).forEach(function(c){
+      var cpLista = cpComprasFiltradas();
+      cpLista.slice().sort(function(a, b){ return (b.data || '').localeCompare(a.data || '') || (b.criadoEm || 0) - (a.criadoEm || 0); }).slice(0, comprasFeedLimite).forEach(function(c){
         var prC = state.produtos.find(function(p){ return p.id === c.produtoId; });
         var k = (c.data || '').slice(0,7) || 'sem data';
         if(k !== mesCp){ if(mesCp !== null) html += '</div>'; mesCp = k; html += '<div class="cp-mes">' + (k === 'sem data' ? 'Sem data' : MESES[parseInt(k.slice(5,7), 10) - 1] + ' ' + k.slice(0,4)) + '</div><div class="fn-lista">'; }
         var tpC = prC ? pdTipo(prC) : {ic:'📦', cor:'#8B8368'};
-        html += '<div class="fn-row">';
+        html += '<div class="fn-row" data-cp-busca="' + escapeHtml(semAcento((prC ? prC.nome : '') + ' ' + (c.fornecedorId ? parceiroNome(c.fornecedorId) : '') + ' ' + (c.notaFiscal || ''))) + '">';
         html += '<span class="ct-data"><b>' + (c.data ? c.data.slice(8,10) : '—') + '</b><small>' + (c.data ? MESES[parseInt(c.data.slice(5,7), 10) - 1].slice(0,3) : '') + '</small></span>';
         html += '<span class="fn-ic" style="background:' + tpC.cor + '22;">' + tpC.ic + '</span>';
         html += '<div class="fn-main"><div class="fn-desc">' + (prC ? escapeHtml(prC.nome) : '—') + '</div><div class="fn-sub">' + (c.fornecedorId ? '🏪 ' + escapeHtml(parceiroNome(c.fornecedorId)) + ' · ' : '') + fmtNum(c.quantidade) + (prC ? ' ' + escapeHtml(unidadeControle(prC)) : '') + (c.embalagemNome ? ' (' + fmtNum(c.qtdEmbalagens) + ' ' + escapeHtml(c.embalagemNome) + ')' : '') + ' × ' + fmtBRL(c.valorUnitario) + '</div></div>';
@@ -6655,10 +6719,10 @@
         html += '</div>';
       });
       if(mesCp !== null) html += '</div>';
-      if(state.compras.length > comprasFeedLimite) html += '<div style="text-align:center; margin:12px 0;"><button type="button" class="tl-btn" data-action="cp-mais">▼ Mostrar mais (' + (state.compras.length - comprasFeedLimite) + ')</button></div>';
+      if(cpLista.length > comprasFeedLimite) html += '<div style="text-align:center; margin:12px 0;"><button type="button" class="tl-btn" data-action="cp-mais">▼ Mostrar mais (' + (cpLista.length - comprasFeedLimite) + ')</button></div>';
       html += '<details style="padding:0 14px 12px;"><summary style="cursor:pointer; font-size:12.5px; color:var(--ink-soft); font-weight:600;">☰ Ver em tabela</summary>';
       html += '<div class="table-wrap"><table><thead><tr><th>Data</th><th>Produto</th><th>Fornecedor</th><th>Quantidade</th><th>Valor unit.</th><th>Valor total</th><th>Status</th><th></th></tr></thead><tbody>';
-      state.compras.slice().sort(function(a,b){ return (b.criadoEm||0)-(a.criadoEm||0); }).forEach(function(c){
+      cpLista.slice().sort(function(a,b){ return (b.criadoEm||0)-(a.criadoEm||0); }).forEach(function(c){
         var produto = state.produtos.find(function(p){ return p.id === c.produtoId; });
         html += '<tr>';
         html += '<td>' + fmtDate(c.data) + '</td>';
@@ -6674,9 +6738,11 @@
       html += '</tbody></table></div></details>';
     }
     html += '</div>';
+    } // fim da visão "itens"
     html += '<div class="paper note-box">Compras marcadas como "Recebido" somam automaticamente no estoque (aba Produtos) e criam uma despesa "Pago" no Financeiro no momento em que são criadas. Editar uma compra corrige o estoque pela diferença, atualiza o lançamento no Financeiro e recalcula o custo das aplicações desse produto no Diário de Campo. Remover uma compra tira a quantidade do estoque e apaga a despesa ligada a ela.</div>';
     } // fim do "if(!nfeTelaFocoAtiva)" da lista de compras
     el.innerHTML = html;
+    if(cpBuscaTxt) cpAplicarBusca();
     var compraEdit = editingRecord;
     atualizarCampoEmbalagemCompra(compraEdit ? (compraEdit.embalagemNome || '') : undefined);
   }
@@ -17963,6 +18029,9 @@
     if(action === 'sv-novo' || action === 'sv-fechar-form'){ servicosFormAberto = action === 'sv-novo'; renderServicosPrestados(); var fSv = document.getElementById('form-servico'); if(fSv && servicosFormAberto) fSv.scrollIntoView({behavior:'smooth', block:'start'}); return; }
     if(action === 'pr-novo' || action === 'pr-fechar-form'){ propriedadesFormAberto = action === 'pr-novo'; if(propriedadesFormAberto) editState = null; renderPropriedades(); var fPr2 = document.querySelector('#tab-propriedades .form-card'); if(fPr2 && propriedadesFormAberto) fPr2.scrollIntoView({behavior:'smooth', block:'start'}); return; }
     if(action === 'dash-ir'){ var tbD = btn.getAttribute('data-tab'); var nbD = document.querySelector('.nav-btn[data-tab="' + tbD + '"]'); if(nbD){ nbD.click(); window.scrollTo(0, 0); } return; }
+    if(action === 'cp-vista'){ cpVista = btn.dataset.v; try{ localStorage.setItem('agro-cp-vista', cpVista); }catch(e2){} renderCompras(); return; }
+    if(action === 'cp-ano'){ cpAnoSel = btn.dataset.ano; renderCompras(); return; }
+    if(action === 'cp-nota'){ cpNotaAberta[btn.dataset.k] = !cpNotaAberta[btn.dataset.k]; renderCompras(); return; }
     if(action === 'cp-mais'){ comprasFeedLimite += 100; renderCompras(); return; }
     if(action === 'co-abrir'){ colheitaFormAberto = btn.getAttribute('data-f'); editState = null; renderProducao(); var fCo = document.getElementById(colheitaFormAberto === 'venda' ? 'form-colheita-venda' : 'form-colheita-entrada'); if(fCo) fCo.scrollIntoView({behavior:'smooth', block:'start'}); return; }
     if(action === 'co-fechar'){ colheitaFormAberto = null; renderProducao(); return; }
